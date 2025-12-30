@@ -1,0 +1,128 @@
+{
+  "users": [
+    {
+      "id": "10",
+      "username": "mia_hernandez",
+      "email": "mia.hernandez@example.com",
+      "name": "Mia ",
+      "phone": "012-345-6789",
+      "website": "miahernandez.biz"
+    },
+    {
+      "id": "11",
+      "username": "william_king",
+      "email": "william.king@example.com",
+      "name": "William King",
+      "phone": "123-456-7891",
+      "website": "williamking.tech"
+    },
+    {
+      "id": "12",
+      "username": "ava_scott",
+      "email": "ava.scott@example.com",
+      "name": "Ava Scott",
+      "phone": "234-567-8902",
+      "website": "avascott.co"
+    },
+    {
+      "id": "13",
+      "username": "james_walker",
+      "email": "james.walker@example.com",
+      "name": "James Walker",
+      "phone": "345-678-9013",
+      "website": "jameswalker.design"
+    },
+    {
+      "id": "14",
+      "username": "charlotte_lewis",
+      "email": "charlotte.lewis@example.com",
+      "name": "Charlotte Lewis",
+      "phone": "456-789-0124",
+      "website": "charlottelewis.org"
+    },
+    {
+      "id": "15",
+      "username": "logan_roberts",
+      "email": "logan.roberts@example.com",
+      "name": "Logan Roberts",
+      "phone": "567-890-1235",
+      "website": "loganroberts.net"
+    },
+    {
+      "id": "16",
+      "username": "lily_clark",
+      "email": "lily.clark@example.com",
+      "name": "Lily Clark",
+      "phone": "678-901-2346",
+      "website": "lilyclark.biz"
+    },
+    {
+      "id": "17",
+      "username": "ethan_white",
+      "email": "ethan.white@example.com",
+      "name": "Ethan White",
+      "phone": "789-012-3457",
+      "website": "ethanwhite.info"
+    },
+    {
+      "id": "18",
+      "username": "amelia_moore",
+      "email": "amelia.moore@example.com",
+      "name": "Amelia Moore",
+      "phone": "890-123-4568",
+      "website": "ameliamoore.co"
+    },
+    {
+      "id": "19",
+      "username": "lucas_anderson",
+      "email": "lucas.anderson@example.com",
+      "name": "Lucas Anderson",
+      "phone": "901-234-5679",
+      "website": "lucasanderson.com"
+    },
+    {
+      "id": "20",
+      "username": "ella_jackson",
+      "email": "ella.jackson@example.com",
+      "name": "Ella Jackson",
+      "phone": "012-345-6780",
+      "website": "ellajackson.dev"
+    },
+    {
+      "id": "af8e",
+      "name": "Nik",
+      "email": "nk@gmail.com",
+      "phone": "620"
+    },
+    {
+      "id": "ace5",
+      "name": "Nikhil Raj",
+      "email": "nikhil01575@gmail.com",
+      "phone": "06203184289"
+    },
+    {
+      "id": "fb77",
+      "name": "234r5ty",
+      "email": "shashiraj9155@gmail.com",
+      "phone": "09508177426"
+    },
+    {
+      "id": "39ed",
+      "name": "spndan",
+      "email": "spandanswzin311@gmail.com",
+      "phone": "7303938317"
+    },
+    {
+      "id": "5a84",
+      "name": "",
+      "email": "",
+      "tel": ""
+    },
+    {
+      "id": "7168",
+      "name": "test",
+      "email": "test@gmail.com",
+      "tel": "56565656565"
+    }
+  ]
+}
